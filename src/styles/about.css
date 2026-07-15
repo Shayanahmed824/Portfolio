@@ -1,0 +1,148 @@
+.about-page{
+
+    min-height:100vh;
+
+    padding:130px 10%;
+
+    background:#08111f;
+
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    padding:10px 20px;
+
+    border-radius:40px;
+
+    background:rgba(56,189,248,.1);
+
+    border:1px solid rgba(56,189,248,.4);
+
+    color:#38bdf8;
+
+    margin-bottom:20px;
+
+}
+
+.about-page h1{
+
+    font-size:55px;
+
+    margin-bottom:60px;
+
+}
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:40px;
+
+}
+
+.about-card{
+
+    background:#111827;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    padding:40px;
+
+    border-radius:25px;
+
+}
+
+.about-card h2{
+
+    color:#38bdf8;
+
+    margin-bottom:25px;
+
+}
+
+.about-card p{
+
+    color:#cbd5e1;
+
+    line-height:2;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+}
+
+.about-card span{
+
+    color:#38bdf8;
+
+    font-weight:bold;
+
+}
+
+.stats{
+
+    display:grid;
+
+    gap:25px;
+
+}
+
+.stat-box{
+
+    background:#111827;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.stat-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 30px rgba(56,189,248,.25);
+
+}
+
+.stat-box h2{
+
+    color:#38bdf8;
+
+    font-size:40px;
+
+    margin-bottom:12px;
+
+}
+
+.stat-box p{
+
+    color:#cbd5e1;
+
+}
+
+@media(max-width:900px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-page h1{
+
+font-size:40px;
+
+}
+
+}
+

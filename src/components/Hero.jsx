@@ -1,65 +1,78 @@
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import "../styles/Hero.css";
 
 function Hero() {
   return (
-    <motion.section
-  className="hero"
-  initial={{ opacity: 0, y: 80 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.8 }}
->
+    <section className="hero">
 
-    <div className="blob blob1"></div>
-<div className="blob blob2"></div>
-<div className="blob blob3"></div>
+      <div className="hero-glow hero-glow-1"></div>
+      <div className="hero-glow hero-glow-2"></div>
 
-  <div className="hero-content">
+      <div className="hero-content">
 
-    <p className="hero-tag">
-      👋 Welcome to my Portfolio
-    </p>
+        <div className="hero-left">
 
-    <h1>
-      Hi, I'm <span>Shayan Ahmed</span>
-    </h1>
+          <p className="hero-tag">👋 Hello, I'm</p>
 
-    <h2>
-      Full Stack Developer & BSCS Student
-    </h2>
+          <h1>
+            Shayan <span>Ahmed</span>
+          </h1>
 
-    <p className="hero-description">
-      I build modern, responsive and user-friendly web applications
-      using React, ASP.NET Core MVC, Flutter, C#, SQL Server and
-      JavaScript.
-    </p>
+          <h2>Full Stack Developer</h2>
 
+          <p className="hero-description">
+            I build modern, responsive and scalable web & mobile
+            applications using React, Flutter, ASP.NET Core MVC and SQL Server.
+          </p>
 
-    <div className="hero-buttons">
+          <div className="hero-buttons">
 
-      <motion.div whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }}>
-        <Link to="/projects" className="btn btn-primary">
-          View Projects
-        </Link>
-      </motion.div>
+            <a href="/cv.pdf" className="btn btn-primary">
+              Download CV
+            </a>
 
-      <motion.div whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.95 }}>
-        <Link to="/contact" className="btn btn-outline">
-          Contact Me
-        </Link>
-      </motion.div>
+            <Link to="/contact" className="btn btn-outline">
+              Contact Me
+            </Link>
 
-    </div>
-    
+          </div>
+
+        </div>
+
+<div className="hero-right">
+
+  <div className="code-card">
+
+    <span className="code-blue">const</span> developer = {"{"}<br />
+
+    &nbsp;&nbsp;name: <span className="code-green">"Shayan Ahmed"</span>,<br />
+
+    &nbsp;&nbsp;role: <span className="code-green">"Full Stack Developer"</span>,<br />
+
+    &nbsp;&nbsp;location: <span className="code-green">"Karachi, Pakistan"</span>,<br />
+
+    &nbsp;&nbsp;skills: [<br />
+    &nbsp;&nbsp;&nbsp;&nbsp;"React",<br />
+    &nbsp;&nbsp;&nbsp;&nbsp;"Flutter",<br />
+    &nbsp;&nbsp;&nbsp;&nbsp;"ASP.NET Core",<br />
+    &nbsp;&nbsp;&nbsp;&nbsp;"SQL Server"<br />
+    &nbsp;&nbsp;]<br />
+
+    {"}"};
+
+  </div>
 
 </div>
-  <div className="scroll-indicator">
-    ↓
-  </div>
-</motion.section>
+
+      </div>
+
+      <div className="scroll-indicator">
+        <span>Scroll Down</span>
+        <div className="arrow">↓</div>
+      </div>
+
+    </section>
   );
 }
-
-
 
 export default Hero;

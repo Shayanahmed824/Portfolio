@@ -1,148 +1,204 @@
 .about-page{
-
     min-height:100vh;
-
-    padding:130px 10%;
-
+    padding:140px 10% 110px;
     background:#08111f;
-
 }
 
-.section-tag{
-
-    display:inline-block;
-
-    padding:10px 20px;
-
-    border-radius:40px;
-
-    background:rgba(56,189,248,.1);
-
-    border:1px solid rgba(56,189,248,.4);
-
-    color:#38bdf8;
-
-    margin-bottom:20px;
-
-}
-
-.about-page h1{
-
-    font-size:55px;
-
+.about-heading{
+    max-width:760px;
     margin-bottom:60px;
+}
 
+.about-heading h1{
+    color:#fff;
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.about-heading > p:last-child{
+    color:#94a3b8;
+    font-size:17px;
+    line-height:1.8;
 }
 
 .about-grid{
-
     display:grid;
-
     grid-template-columns:2fr 1fr;
-
-    gap:40px;
-
+    gap:32px;
+    align-items:stretch;
 }
 
 .about-card{
-
+    position:relative;
     background:#111827;
-
     border:1px solid rgba(255,255,255,.08);
+    padding:42px;
+    border-radius:24px;
+    overflow:hidden;
+    transition:.35s ease;
+}
 
-    padding:40px;
+.about-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:3px;
+    background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+}
 
-    border-radius:25px;
+.about-card:hover{
+    border-color:rgba(56,189,248,.3);
+    box-shadow:0 20px 45px rgba(0,0,0,.3);
+}
 
+.about-card-top{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:26px;
+}
+
+.about-number{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    background:rgba(56,189,248,.1);
+    border:1px solid rgba(56,189,248,.25);
+    color:#38bdf8;
+    font-size:13px;
+    font-weight:700;
 }
 
 .about-card h2{
-
     color:#38bdf8;
-
-    margin-bottom:25px;
-
+    font-size:27px;
 }
 
 .about-card p{
-
     color:#cbd5e1;
-
-    line-height:2;
-
+    line-height:1.9;
     margin-bottom:20px;
-
-    font-size:18px;
-
+    font-size:17px;
 }
 
-.about-card span{
-
+.about-card p span{
     color:#38bdf8;
+    font-weight:700;
+}
 
-    font-weight:bold;
+.about-highlights{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:30px;
+}
 
+.about-highlights span{
+    color:#cbd5e1;
+    background:#1f2937;
+    border:1px solid rgba(255,255,255,.06);
+    padding:9px 14px;
+    border-radius:30px;
+    font-size:13px;
 }
 
 .stats{
-
     display:grid;
-
-    gap:25px;
-
+    grid-template-columns:1fr 1fr;
+    gap:20px;
 }
 
 .stat-box{
-
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:190px;
     background:#111827;
-
-    padding:35px;
-
+    border:1px solid rgba(255,255,255,.08);
+    padding:28px;
     border-radius:20px;
-
     text-align:center;
-
-    transition:.3s;
-
+    transition:.35s ease;
 }
 
 .stat-box:hover{
-
     transform:translateY(-8px);
+    border-color:rgba(56,189,248,.35);
+    box-shadow:0 18px 35px rgba(0,0,0,.3);
+}
 
-    box-shadow:0 0 30px rgba(56,189,248,.25);
-
+.stat-number{
+    position:absolute;
+    top:16px;
+    right:18px;
+    color:#475569;
+    font-size:12px;
+    font-weight:700;
 }
 
 .stat-box h2{
-
     color:#38bdf8;
-
     font-size:40px;
-
-    margin-bottom:12px;
-
+    margin-bottom:10px;
 }
 
 .stat-box p{
-
     color:#cbd5e1;
+    font-size:14px;
+    line-height:1.5;
+}
+
+@media(max-width:1050px){
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
 
 }
 
-@media(max-width:900px){
+@media(max-width:700px){
 
-.about-grid{
+    .about-page{
+        padding:120px 6% 85px;
+    }
 
-grid-template-columns:1fr;
+    .about-heading h1{
+        font-size:40px;
+    }
+
+    .about-heading{
+        margin-bottom:42px;
+    }
+
+    .about-card{
+        padding:30px 24px;
+    }
+
+    .about-card p{
+        font-size:15px;
+    }
 
 }
 
-.about-page h1{
+@media(max-width:500px){
 
-font-size:40px;
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .stat-box{
+        min-height:150px;
+    }
+
+    .about-heading h1{
+        font-size:34px;
+    }
 
 }
-
-}
-

@@ -8,21 +8,25 @@
 
     width:100%;
 
-    height:80px;
+    height:82px;
 
-    backdrop-filter:blur(15px);
+    display:flex;
 
-    background:rgba(9,11,24,.75);
+    align-items:center;
 
-    border-bottom:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+
+    background:rgba(5,8,22,.78);
+
+    border-bottom:1px solid rgba(255,255,255,.06);
 
     z-index:999;
+
+    transition:.35s ease;
 
 }
 
 .nav-container{
-
-    height:100%;
 
     display:flex;
 
@@ -30,15 +34,27 @@
 
     align-items:center;
 
+    height:100%;
+
 }
 
 .logo{
 
     font-size:34px;
 
-    font-weight:bold;
+    font-weight:700;
 
     color:#38bdf8;
+
+    letter-spacing:.5px;
+
+    transition:.3s;
+
+}
+
+.logo:hover{
+
+    transform:scale(1.05);
 
 }
 
@@ -52,25 +68,59 @@
 
     display:flex;
 
-    gap:40px;
+    align-items:center;
+
+    gap:38px;
+
+    list-style:none;
 
 }
 
 .nav-links a{
 
-    color:#fff;
+    position:relative;
 
-    font-size:17px;
+    color:#e5e7eb;
+
+    font-size:16px;
+
+    font-weight:500;
 
     transition:.3s;
-
-    position:relative;
 
 }
 
 .nav-links a:hover{
 
     color:#38bdf8;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#38bdf8;
+
+    transform:translateX(-50%);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
 
 }
 
@@ -82,19 +132,104 @@
 
 .nav-links a.active::after{
 
-    content:"";
-
-    position:absolute;
-
-    left:0;
-
-    bottom:-8px;
-
     width:100%;
-
-    height:2px;
-
-    background:#38bdf8;
 
 }
 
+@media(max-width:900px){
+
+.nav-links{
+
+    gap:22px;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+}
+
+}
+
+.menu-btn{
+
+    display:none;
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    font-size:32px;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:900px){
+
+.nav-container{
+
+    position:relative;
+
+}
+
+.menu-btn{
+
+    display:block;
+
+}
+
+.nav-links{
+
+    position:absolute;
+
+    top:82px;
+
+    right:0;
+
+    width:260px;
+
+    background:#111827;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+
+    padding:35px 0;
+
+    transform:translateY(-20px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+}
+
+.nav-links.active{
+
+    transform:translateY(0);
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+}

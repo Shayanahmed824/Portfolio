@@ -1,51 +1,148 @@
 import Hero from "../components/Hero";
-import "../styles/home.css";
 import { Link } from "react-router-dom";
+import "../styles/home.css";
 
 function Home() {
   return (
     <>
 
+      {/* ================= HERO ================= */}
+
       <Hero />
 
-      {/* ================= ABOUT PREVIEW ================= */}
+      {/* ================= FEATURED PROJECTS ================= */}
 
-      <section className="home-about">
+      <section className="featured-projects">
 
         <div className="container">
 
-          <p className="section-tag">About Me</p>
+          <div className="section-heading">
 
-          <h2>Passionate Full Stack Developer</h2>
+            <p className="section-tag">Featured Projects</p>
 
-          <p className="about-text">
-            Hello! I'm <strong>Shayan Ahmed</strong>, a BSCS student from
-            Karachi who enjoys creating modern, responsive and interactive
-            websites and applications.
-          </p>
+            <h2>Some Things I Have Built</h2>
 
-          <p className="about-text">
-            I specialize in React, Flutter, ASP.NET Core MVC, C#, SQL Server,
-            JavaScript and modern frontend design. I enjoy turning ideas into
-            beautiful and functional applications.
-          </p>
+            <p className="section-description">
+              A selection of web and mobile applications I have created while
+              improving my development, design and problem-solving skills.
+            </p>
 
-          <div className="about-cards">
+          </div>
 
-            <div className="mini-card">
-              <h3>10+</h3>
-              <p>Projects Completed</p>
-            </div>
+          <div className="project-grid">
 
-            <div className="mini-card">
-              <h3>6+</h3>
-              <p>Technologies</p>
-            </div>
+            <article className="project-card">
 
-            <div className="mini-card">
-              <h3>2+</h3>
-              <p>Years Learning</p>
-            </div>
+              <div className="project-top">
+
+                <span className="project-number">01</span>
+
+                <span className="project-category">
+                  Mobile Application
+                </span>
+
+              </div>
+
+              <div className="project-icon">
+                📊
+              </div>
+
+              <h3>Expense Tracker</h3>
+
+              <p>
+                A modern Flutter application for managing income, expenses and
+                financial activity through a clean and responsive interface.
+              </p>
+
+              <div className="project-technologies">
+
+                <span>Flutter</span>
+
+                <span>Dart</span>
+
+                <span>Firebase</span>
+
+              </div>
+
+            </article>
+
+            <article className="project-card">
+
+              <div className="project-top">
+
+                <span className="project-number">02</span>
+
+                <span className="project-category">
+                  Web Application
+                </span>
+
+              </div>
+
+              <div className="project-icon">
+                👟
+              </div>
+
+              <h3>Shoe Store</h3>
+
+              <p>
+                An ASP.NET Core MVC e-commerce website with product management,
+                categories, database integration and a responsive storefront.
+              </p>
+
+              <div className="project-technologies">
+
+                <span>ASP.NET Core</span>
+
+                <span>C#</span>
+
+                <span>SQL Server</span>
+
+              </div>
+
+            </article>
+
+            <article className="project-card">
+
+              <div className="project-top">
+
+                <span className="project-number">03</span>
+
+                <span className="project-category">
+                  Frontend Project
+                </span>
+
+              </div>
+
+              <div className="project-icon">
+                💻
+              </div>
+
+              <h3>React Portfolio</h3>
+
+              <p>
+                A responsive personal portfolio website featuring modern
+                layouts, reusable components, smooth interactions and routing.
+              </p>
+
+              <div className="project-technologies">
+
+                <span>React</span>
+
+                <span>JavaScript</span>
+
+                <span>CSS</span>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <div className="section-action">
+
+            <Link to="/projects" className="btn btn-outline">
+              View All Projects
+            </Link>
 
           </div>
 
@@ -59,82 +156,156 @@ function Home() {
 
         <div className="container">
 
-          <p className="section-tag">My Skills</p>
+          <div className="section-heading">
 
-          <h2>Technologies I Use</h2>
+            <p className="section-tag">My Skills</p>
 
-          <div className="skills-grid">
+            <h2>Technologies I Work With</h2>
 
-            <div className="skill-box">⚛ React</div>
-
-            <div className="skill-box">🎯 JavaScript</div>
-
-            <div className="skill-box">💙 Flutter</div>
-
-            <div className="skill-box">🟣 C#</div>
-
-            <div className="skill-box">🖥 ASP.NET Core</div>
-
-            <div className="skill-box">🗄 SQL Server</div>
-
-            <div className="skill-box">🎨 HTML / CSS</div>
-
-            <div className="skill-box">📱 Responsive Design</div>
+            <p className="section-description">
+              I use modern technologies to build responsive websites,
+              full-stack applications and cross-platform mobile experiences.
+            </p>
 
           </div>
 
-        </div>
+          <div className="skills-grid">
 
-      </section>
+            <div className="skill-box">
 
-      {/* ================= FEATURED PROJECTS ================= */}
+              <div className="skill-icon">
+                ⚛
+              </div>
 
-      <section className="featured-projects">
+              <div className="skill-content">
 
-        <div className="container">
+                <h3>React</h3>
 
-          <p className="section-tag">Projects</p>
+                <p>Frontend Library</p>
 
-          <h2>Featured Work</h2>
-
-          <div className="project-grid">
-
-            <div className="project-card">
-
-              <div className="project-image"></div>
-
-              <h3>Expense Tracker</h3>
-
-              <p>
-                Flutter application for managing income and expenses with
-                beautiful charts.
-              </p>
+              </div>
 
             </div>
 
-            <div className="project-card">
+            <div className="skill-box">
 
-              <div className="project-image"></div>
+              <div className="skill-icon">
+                JS
+              </div>
 
-              <h3>Shoe Store</h3>
+              <div className="skill-content">
 
-              <p>
-                Modern ASP.NET Core MVC e-commerce website with SQL Server.
-              </p>
+                <h3>JavaScript</h3>
+
+                <p>Web Development</p>
+
+              </div>
+
+            </div>
+
+            <div className="skill-box">
+
+              <div className="skill-icon">
+                💙
+              </div>
+
+              <div className="skill-content">
+
+                <h3>Flutter</h3>
+
+                <p>Mobile Development</p>
+
+              </div>
 
             </div>
 
-            <div className="project-card">
+            <div className="skill-box">
 
-              <div className="project-image"></div>
+              <div className="skill-icon">
+                C#
+              </div>
 
-              <h3>React Portfolio</h3>
+              <div className="skill-content">
 
-              <p>
-                Responsive portfolio with animations and premium UI.
-              </p>
+                <h3>C#</h3>
+
+                <p>Backend Development</p>
+
+              </div>
 
             </div>
+
+            <div className="skill-box">
+
+              <div className="skill-icon">
+                🖥
+              </div>
+
+              <div className="skill-content">
+
+                <h3>ASP.NET Core</h3>
+
+                <p>Full Stack Framework</p>
+
+              </div>
+
+            </div>
+
+            <div className="skill-box">
+
+              <div className="skill-icon">
+                🗄
+              </div>
+
+              <div className="skill-content">
+
+                <h3>SQL Server</h3>
+
+                <p>Database Management</p>
+
+              </div>
+
+            </div>
+
+            <div className="skill-box">
+
+              <div className="skill-icon">
+                &lt;/&gt;
+              </div>
+
+              <div className="skill-content">
+
+                <h3>HTML & CSS</h3>
+
+                <p>Frontend Design</p>
+
+              </div>
+
+            </div>
+
+            <div className="skill-box">
+
+              <div className="skill-icon">
+                📱
+              </div>
+
+              <div className="skill-content">
+
+                <h3>Responsive Design</h3>
+
+                <p>All Screen Sizes</p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div className="section-action">
+
+            <Link to="/skills" className="btn btn-outline">
+              Explore My Skills
+            </Link>
 
           </div>
 
@@ -148,36 +319,62 @@ function Home() {
 
         <div className="container">
 
-          <h2>Why Choose Me?</h2>
+          <div className="section-heading">
+
+            <p className="section-tag">Why Choose Me</p>
+
+            <h2>Focused On Quality and Experience</h2>
+
+            <p className="section-description">
+              I focus on building applications that look modern, perform
+              smoothly and provide a simple experience for users.
+            </p>
+
+          </div>
 
           <div className="why-grid">
 
             <div className="why-card">
 
-              <h3>⚡ Fast</h3>
+              <div className="why-icon">
+                ⚡
+              </div>
+
+              <h3>Fast Performance</h3>
 
               <p>
-                Optimized websites with excellent performance.
+                I build optimized applications with clean structure, efficient
+                code and smooth performance.
               </p>
 
             </div>
 
             <div className="why-card">
 
-              <h3>🎨 Modern UI</h3>
+              <div className="why-icon">
+                🎨
+              </div>
+
+              <h3>Modern Interface</h3>
 
               <p>
-                Beautiful interfaces with smooth user experience.
+                I create clean and visually appealing interfaces with attention
+                to spacing, colors and usability.
               </p>
 
             </div>
 
             <div className="why-card">
 
-              <h3>📱 Responsive</h3>
+              <div className="why-icon">
+                📱
+              </div>
+
+              <h3>Fully Responsive</h3>
 
               <p>
-                Looks perfect on desktop, tablet and mobile.
+                Every layout is designed to work properly across desktop,
+                tablet and mobile devices.
               </p>
 
             </div>
@@ -192,15 +389,44 @@ function Home() {
 
       <section className="cta">
 
-        <h2>Let's Build Something Amazing Together 🚀</h2>
+        <div className="cta-glow"></div>
 
-        <p>
-          I'm always excited to work on new ideas and challenging projects.
-        </p>
+        <div className="container cta-content">
 
-<Link to="/contact" className="btn btn-primary">
-  Contact Me
-</Link>
+          <p className="section-tag">Have A Project In Mind?</p>
+
+          <h2>
+            Let's Build Something
+            <span> Amazing Together.</span>
+          </h2>
+
+          <p>
+            I am interested in new projects, internships and opportunities
+            where I can contribute, learn and create meaningful digital
+            experiences.
+          </p>
+
+          <div className="cta-buttons">
+
+            <Link to="/contact" className="btn btn-primary">
+              Contact Me
+            </Link>
+
+            <Link to="/projects" className="btn btn-outline">
+              View Projects
+            </Link>
+
+          </div>
+
+          <div className="availability">
+
+            <span className="availability-dot"></span>
+
+            Available for internships and freelance opportunities
+
+          </div>
+
+        </div>
 
       </section>
 

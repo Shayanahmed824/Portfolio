@@ -1,48 +1,91 @@
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-
+import { HiOutlineMenu, HiOutlineX } from "react-icons/hi";
 
 function Navbar() {
+
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
+
     <header className="navbar">
 
       <div className="container nav-container">
 
-        <Link className="logo" to="/">
+        <Link
+          className="logo"
+          to="/"
+          onClick={() => setMenuOpen(false)}
+        >
           Shayan<span>.</span>
         </Link>
 
         <nav>
 
-          <ul className="nav-links">
+          <ul className={menuOpen ? "nav-links active" : "nav-links"}>
 
             <li>
-              <NavLink to="/">Home</NavLink>
+              <NavLink
+                to="/"
+                onClick={() => setMenuOpen(false)}
+              >
+                Home
+              </NavLink>
             </li>
 
             <li>
-              <NavLink to="/about">About</NavLink>
+              <NavLink
+                to="/about"
+                onClick={() => setMenuOpen(false)}
+              >
+                About
+              </NavLink>
             </li>
 
             <li>
-              <NavLink to="/skills">Skills</NavLink>
+              <NavLink
+                to="/skills"
+                onClick={() => setMenuOpen(false)}
+              >
+                Skills
+              </NavLink>
             </li>
 
             <li>
-              <NavLink to="/projects">Projects</NavLink>
+              <NavLink
+                to="/projects"
+                onClick={() => setMenuOpen(false)}
+              >
+                Projects
+              </NavLink>
             </li>
 
             <li>
-              <NavLink to="/contact">Contact</NavLink>
+              <NavLink
+                to="/contact"
+                onClick={() => setMenuOpen(false)}
+              >
+                Contact
+              </NavLink>
             </li>
 
           </ul>
 
-
         </nav>
+
+        <button
+          className="menu-btn"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+
+          {menuOpen ? <HiOutlineX /> : <HiOutlineMenu />}
+
+        </button>
 
       </div>
 
     </header>
+
   );
 }
 
